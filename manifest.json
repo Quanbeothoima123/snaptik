@@ -12,7 +12,7 @@
    "content_scripts": [ {
       "all_frames": true,
       "css": [ "/assets/app.css", "/assets/button.css" ],
-      "js": [ "/js/app.js", "/js/free-release.js" ],
+      "js": [ "/js/free-release.js", "/js/app.js" ],
       "matches": [ "https://*.tiktok.com/*" ],
       "run_at": "document_idle"
    } ],
