@@ -352,7 +352,13 @@
             },
             n = function (t) {
               let n = document.createElement("button");
-              return (e(n), (n.dataset.ttbd_place = t), n);
+              return (
+                e(n),
+                (n.dataset.ttbd_place = t),
+                (n.title = chrome.i18n.getMessage("download_all")),
+                (n.setAttribute("aria-label", n.title)),
+                n
+              );
             },
             i = function () {
               ((this.className = "ttbd_user_download preload"),
@@ -10554,10 +10560,8 @@
           hn: null,
           _n() {
             let t = this,
-              n = document.querySelector(
-                e()._bulk_insert_place_side,
-              )?.parentElement,
-              i = "side";
+              n = document.querySelector(e()._bulk_insert_place_1),
+              i = "profile-header";
             if (
               (!n &&
                 this.fn > 2 &&
@@ -10586,7 +10590,9 @@
                 (this.tn = !0),
                 (this.sn = r()(i)),
                 (this.dn = this.dn || K),
-                n.appendChild(this.sn),
+                "profile-header" === i
+                  ? n.prepend(this.sn)
+                  : n.appendChild(this.sn),
                 this.sn.dt(i, n),
                 this.sn.ct(t.pn.bind(this)),
                 this.vn(),

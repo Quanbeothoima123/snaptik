@@ -248,6 +248,26 @@ body .ttbd_modal_user {
   align-self: center;
   min-height: 40px;
 }
+.ttbd_user_download[data-ttbd_place="profile-header"] {
+  width: 44px;
+  min-width: 44px;
+  max-width: 44px;
+  min-height: 44px;
+  height: 44px;
+  padding: 0;
+  margin-right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+.ttbd_user_download[data-ttbd_place="profile-header"] .text {
+  display: none;
+}
+.ttbd_user_download[data-ttbd_place="profile-header"] .base {
+  display: flex;
+  align-items: center;
+}
 @media screen and (max-width: 1024px) {
   .ttbd_user_download {
     min-width: 40px;
