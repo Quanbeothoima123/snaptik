@@ -1,0 +1,161 @@
+{
+   "available_now": {
+      "message": "Maintenant disponible"
+   },
+   "cancel": {
+      "message": "Annuler"
+   },
+   "continue": {
+      "message": "Continuer"
+   },
+   "description": {
+      "message": "Téléchargez des vidéos TikTok sans filigrane. Enregistrez plusieurs vidéos en un clic. Fonctionne directement sur TikTok"
+   },
+   "disable_one_by_one_warning": {
+      "message": "Ne plus afficher ce message"
+   },
+   "download": {
+      "message": "Télécharger"
+   },
+   "download_all": {
+      "message": "Tout télécharger"
+   },
+   "download_by_zip": {
+      "message": "Créer un ZIP"
+   },
+   "download_from": {
+      "message": "Télécharger depuis"
+   },
+   "download_last": {
+      "message": "Télécharger les derniers"
+   },
+   "download_marked": {
+      "message": "Télécharger les sélectionnés"
+   },
+   "download_one_by_one": {
+      "message": "Télécharger un par un"
+   },
+   "download_with_watermark_setting": {
+      "message": "Télécharger avec filigrane"
+   },
+   "download_with_watermark_setting_desc": {
+      "message": "Par défaut, cette option est désactivée, ce qui signifie que toutes les vidéos seront téléchargées sans filigrane si possible"
+   },
+   "downloaded": {
+      "message": "Téléchargé"
+   },
+   "downloading": {
+      "message": "Téléchargement..."
+   },
+   "enough": {
+      "message": "Arrêter"
+   },
+   "error": {
+      "message": "Erreur"
+   },
+   "found": {
+      "message": "Trouvé"
+   },
+   "go_to_downloads_settings": {
+      "message": "Aller aux paramètres de téléchargement"
+   },
+   "later_you_can_get_more": {
+      "message": "Vous pourrez télécharger plus tard"
+   },
+   "modal_date": {
+      "message": "Télécharger par date"
+   },
+   "modal_date_available": {
+      "message": "vidéos disponibles pour le moment. Vous pourrez en télécharger plus plus tard"
+   },
+   "modal_date_choose": {
+      "message": "Télécharger par date : choisissez les dates"
+   },
+   "modal_date_note": {
+      "message": "Note : nous ne connaissons pas la date exacte de la première vidéo sur cette page, le champ « Télécharger depuis » a donc été rempli arbitrairement"
+   },
+   "modal_last": {
+      "message": "Télécharger les dernières vidéos"
+   },
+   "modal_last_enter": {
+      "message": "Télécharger les dernières vidéos : saisir la quantité"
+   },
+   "modal_marked": {
+      "message": "Télécharger les vidéos marquées"
+   },
+   "modal_marked_desc": {
+      "message": "Marquez les vidéos TikTok que vous souhaitez télécharger"
+   },
+   "modal_marked_title": {
+      "message": "Télécharger les vidéos marquées"
+   },
+   "modal_searching": {
+      "message": "Téléchargement des dernières vidéos : recherche en cours..."
+   },
+   "modal_searching_desc": {
+      "message": "Vous pouvez arrêter la recherche de vidéos à tout moment si vous pensez avoir suffisamment de vidéos à télécharger"
+   },
+   "modal_searching_stop": {
+      "message": "Arrêter la recherche de vidéos"
+   },
+   "name": {
+      "message": "Téléchargeur TikTok – Sauvegarde multiple"
+   },
+   "no_dates_video": {
+      "message": "Aucun tiktok trouvé pour ces dates"
+   },
+   "now_available": {
+      "message": "tiktoks disponibles."
+   },
+   "one_by_one_warning_text": {
+      "message": "Lors de l'utilisation du téléchargement un par un, il est conseillé de choisir ou créer un dossier de sauvegarde à l'avance et de désactiver l’option 'Demander à chaque téléchargement où sauvegarder'"
+   },
+   "popup_reload": {
+      "message": "Veuillez actualiser la page et réessayer"
+   },
+   "popup_to_tiktok": {
+      "message": "Aller sur TikTok"
+   },
+   "rate_ext": {
+      "message": "Évaluer l’extension"
+   },
+   "rate_ext_desc": {
+      "message": "Dites-nous comment s’est passée votre expérience"
+   },
+   "save": {
+      "message": "Enregistrer"
+   },
+   "settings": {
+      "message": "Paramètres"
+   },
+   "stop_button_description": {
+      "message": "Vous pouvez cliquer pour arrêter le téléchargement à tout moment"
+   },
+   "to": {
+      "message": "à"
+   },
+   "tryAgainLater": {
+      "message": "Réessayez plus tard"
+   },
+   "unmarked_all": {
+      "message": "Tout désélectionner"
+   },
+   "video_not_found": {
+      "message": "Aucun tiktok trouvé sur la page actuelle"
+   },
+   "video_selected": {
+      "message": "tiktoks sélectionnés"
+   },
+   "videos": {
+      "message": "tiktoks"
+   },
+   "videos_found": {
+      "message": "tiktoks trouvés"
+   },
+   "videos_marked": {
+      "message": "tiktoks sélectionnés"
+   },
+   "wait_download_in_another_tab": {
+      "message": "Veuillez attendre la fin du téléchargement dans un autre onglet"
+   }
+}

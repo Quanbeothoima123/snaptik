@@ -1,0 +1,161 @@
+{
+   "available_now": {
+      "message": "Доступно сейчас"
+   },
+   "cancel": {
+      "message": "Отмена"
+   },
+   "continue": {
+      "message": "Продолжить"
+   },
+   "description": {
+      "message": "Скачивайте видео из TikTok без водяных знаков. Сохраняйте несколько файлов одним кликом. Работает напрямую в TikTok"
+   },
+   "disable_one_by_one_warning": {
+      "message": "Больше не показывать это сообщение"
+   },
+   "download": {
+      "message": "Скачать"
+   },
+   "download_all": {
+      "message": "Скачать все"
+   },
+   "download_by_zip": {
+      "message": "Создать ZIP"
+   },
+   "download_from": {
+      "message": "Скачать с"
+   },
+   "download_last": {
+      "message": "Скачать последние"
+   },
+   "download_marked": {
+      "message": "Скачать отмеченные"
+   },
+   "download_one_by_one": {
+      "message": "Скачивать по одному"
+   },
+   "download_with_watermark_setting": {
+      "message": "Скачать с водяным знаком"
+   },
+   "download_with_watermark_setting_desc": {
+      "message": "По умолчанию эта опция выключена, что означает, что все видео будут скачиваться без водяного знака, если это возможно"
+   },
+   "downloaded": {
+      "message": "Загружено"
+   },
+   "downloading": {
+      "message": "Загрузка..."
+   },
+   "enough": {
+      "message": "Стоп"
+   },
+   "error": {
+      "message": "Ошибка"
+   },
+   "found": {
+      "message": "Найдено"
+   },
+   "go_to_downloads_settings": {
+      "message": "Перейти в настройки загрузок"
+   },
+   "later_you_can_get_more": {
+      "message": "Позже вы сможете скачать больше"
+   },
+   "modal_date": {
+      "message": "Скачать по дате"
+   },
+   "modal_date_available": {
+      "message": "видео доступны сейчас. Позже можно скачать больше"
+   },
+   "modal_date_choose": {
+      "message": "Скачать по дате: выберите даты"
+   },
+   "modal_date_note": {
+      "message": "Примечание: мы не знаем точную дату загрузки первого видео на этой странице, поэтому поле «Скачать с» заполнено условно"
+   },
+   "modal_last": {
+      "message": "Скачать последние видео"
+   },
+   "modal_last_enter": {
+      "message": "Скачать последние видео: введите количество"
+   },
+   "modal_marked": {
+      "message": "Скачать отмеченные видео"
+   },
+   "modal_marked_desc": {
+      "message": "Отметьте видео TikTok, которые хотите скачать"
+   },
+   "modal_marked_title": {
+      "message": "Скачать отмеченные видео"
+   },
+   "modal_searching": {
+      "message": "Скачивание последних видео: поиск видео..."
+   },
+   "modal_searching_desc": {
+      "message": "Вы можете остановить поиск видео в любое время, если считаете, что уже достаточно для загрузки"
+   },
+   "modal_searching_stop": {
+      "message": "Остановить поиск видео"
+   },
+   "name": {
+      "message": "Скачать видео с TikTok – Массово"
+   },
+   "no_dates_video": {
+      "message": "За эти даты тиктоки не найдены"
+   },
+   "now_available": {
+      "message": "тиктоков доступно."
+   },
+   "one_by_one_warning_text": {
+      "message": "При скачивании по одному рекомендуется заранее выбрать или создать папку для сохранения и отключить опцию «Спрашивать каждый раз, куда сохранять»"
+   },
+   "popup_reload": {
+      "message": "Пожалуйста, обновите страницу и попробуйте снова"
+   },
+   "popup_to_tiktok": {
+      "message": "Перейти на TikTok"
+   },
+   "rate_ext": {
+      "message": "Оцените расширение"
+   },
+   "rate_ext_desc": {
+      "message": "Расскажите, как вам понравилось"
+   },
+   "save": {
+      "message": "Сохранить"
+   },
+   "settings": {
+      "message": "Настройки"
+   },
+   "stop_button_description": {
+      "message": "Вы можете в любой момент нажать, чтобы остановить загрузку"
+   },
+   "to": {
+      "message": "до"
+   },
+   "tryAgainLater": {
+      "message": "Попробуйте позже"
+   },
+   "unmarked_all": {
+      "message": "Снять все отметки"
+   },
+   "video_not_found": {
+      "message": "На текущей странице тиктоки не найдены"
+   },
+   "video_selected": {
+      "message": "тиктоки выбраны"
+   },
+   "videos": {
+      "message": "тиктоки"
+   },
+   "videos_found": {
+      "message": "найдено тиктоков"
+   },
+   "videos_marked": {
+      "message": "отмечено тиктоков"
+   },
+   "wait_download_in_another_tab": {
+      "message": "Пожалуйста, дождитесь окончания загрузки в другой вкладке"
+   }
+}

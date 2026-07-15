@@ -1,0 +1,161 @@
+{
+   "available_now": {
+      "message": "Now available"
+   },
+   "cancel": {
+      "message": "Cancel"
+   },
+   "continue": {
+      "message": "Continue"
+   },
+   "description": {
+      "message": "Download TikTok videos without watermark. Bulk save multiple videos with one click. Works directly on TikTok"
+   },
+   "disable_one_by_one_warning": {
+      "message": "Don't show this anymore"
+   },
+   "download": {
+      "message": "Download"
+   },
+   "download_all": {
+      "message": "Download all"
+   },
+   "download_by_zip": {
+      "message": "Create ZIP"
+   },
+   "download_from": {
+      "message": "Download from"
+   },
+   "download_last": {
+      "message": "Download last"
+   },
+   "download_marked": {
+      "message": "Download marked"
+   },
+   "download_one_by_one": {
+      "message": "Download"
+   },
+   "download_with_watermark_setting": {
+      "message": "Download with watermark"
+   },
+   "download_with_watermark_setting_desc": {
+      "message": "By default this option is OFF, which means all videos are to be downloaded without watermark, if possible"
+   },
+   "downloaded": {
+      "message": "Downloaded"
+   },
+   "downloading": {
+      "message": "Downloading..."
+   },
+   "enough": {
+      "message": "Stop"
+   },
+   "error": {
+      "message": "Error"
+   },
+   "found": {
+      "message": "Found"
+   },
+   "go_to_downloads_settings": {
+      "message": "Go to download settings"
+   },
+   "later_you_can_get_more": {
+      "message": "Later you can download more"
+   },
+   "modal_date": {
+      "message": "Download by date"
+   },
+   "modal_date_available": {
+      "message": "videos available for now. Later you can get more"
+   },
+   "modal_date_choose": {
+      "message": "Download by date: Choose dates"
+   },
+   "modal_date_note": {
+      "message": "Note: we don't know the exact date the first video on this page was uploaded, so the 'Download from' field has been filled in arbitrarily"
+   },
+   "modal_last": {
+      "message": "Download latest videos"
+   },
+   "modal_last_enter": {
+      "message": "Download latest videos: Enter amount"
+   },
+   "modal_marked": {
+      "message": "Download marked videos"
+   },
+   "modal_marked_desc": {
+      "message": "Mark TikTok videos you would like to download"
+   },
+   "modal_marked_title": {
+      "message": "Download marked videos"
+   },
+   "modal_searching": {
+      "message": "Download latest videos: Searching videos..."
+   },
+   "modal_searching_desc": {
+      "message": "You can stop searching for videos at any time if you think you've already got enough videos for download"
+   },
+   "modal_searching_stop": {
+      "message": "Stop searching for videos"
+   },
+   "name": {
+      "message": "TikTok Video Downloader – Bulk Save"
+   },
+   "no_dates_video": {
+      "message": "No tiktoks found for these dates"
+   },
+   "now_available": {
+      "message": "tiktoks available."
+   },
+   "one_by_one_warning_text": {
+      "message": "When using one-by-one downloading its a good idea to choose or create save folder in advance, and switch off 'Ask each time where to download' option"
+   },
+   "popup_reload": {
+      "message": "Please refresh the page and try again"
+   },
+   "popup_to_tiktok": {
+      "message": "Go to TikTok"
+   },
+   "rate_ext": {
+      "message": "Rate Extension "
+   },
+   "rate_ext_desc": {
+      "message": "Tell us how was your experience"
+   },
+   "save": {
+      "message": "Save"
+   },
+   "settings": {
+      "message": "Settings"
+   },
+   "stop_button_description": {
+      "message": "You can click to stop downloading at any time"
+   },
+   "to": {
+      "message": "to"
+   },
+   "tryAgainLater": {
+      "message": "Try again later"
+   },
+   "unmarked_all": {
+      "message": "Unmark all"
+   },
+   "video_not_found": {
+      "message": "Not found tiktoks on current page"
+   },
+   "video_selected": {
+      "message": "tiktoks selected"
+   },
+   "videos": {
+      "message": "tiktoks"
+   },
+   "videos_found": {
+      "message": "tiktoks found"
+   },
+   "videos_marked": {
+      "message": "tiktoks marked"
+   },
+   "wait_download_in_another_tab": {
+      "message": "Please wait downloading in another tab is finished"
+   }
+}

@@ -1,0 +1,161 @@
+{
+   "available_now": {
+      "message": "現已可用"
+   },
+   "cancel": {
+      "message": "取消"
+   },
+   "continue": {
+      "message": "繼續"
+   },
+   "description": {
+      "message": "下載無浮水印的 TikTok 影片。只需一鍵即可批次儲存多部影片。直接於 TikTok 內運行"
+   },
+   "disable_one_by_one_warning": {
+      "message": "不再顯示此訊息"
+   },
+   "download": {
+      "message": "下載"
+   },
+   "download_all": {
+      "message": "全部下載"
+   },
+   "download_by_zip": {
+      "message": "建立 ZIP 檔案"
+   },
+   "download_from": {
+      "message": "下載自"
+   },
+   "download_last": {
+      "message": "下載最新影片"
+   },
+   "download_marked": {
+      "message": "下載已標記項目"
+   },
+   "download_one_by_one": {
+      "message": "逐一下載"
+   },
+   "download_with_watermark_setting": {
+      "message": "帶水印下載"
+   },
+   "download_with_watermark_setting_desc": {
+      "message": "此選項預設為關閉，意即所有影片將盡可能無水印下載"
+   },
+   "downloaded": {
+      "message": "已下載"
+   },
+   "downloading": {
+      "message": "下載中..."
+   },
+   "enough": {
+      "message": "停止"
+   },
+   "error": {
+      "message": "錯誤"
+   },
+   "found": {
+      "message": "找到"
+   },
+   "go_to_downloads_settings": {
+      "message": "前往下載設定"
+   },
+   "later_you_can_get_more": {
+      "message": "稍後您可以下載更多"
+   },
+   "modal_date": {
+      "message": "按日期下载"
+   },
+   "modal_date_available": {
+      "message": "目前可用的视频。稍后您可以下载更多"
+   },
+   "modal_date_choose": {
+      "message": "按日期下载：选择日期"
+   },
+   "modal_date_note": {
+      "message": "注意：我们不知道此页面上第一个视频的确切上传日期，因此“从……下载”字段是随意填写的"
+   },
+   "modal_last": {
+      "message": "下载最新视频"
+   },
+   "modal_last_enter": {
+      "message": "下载最新视频：输入数量"
+   },
+   "modal_marked": {
+      "message": "下载已标记视频"
+   },
+   "modal_marked_desc": {
+      "message": "标记您想下载的TikTok视频"
+   },
+   "modal_marked_title": {
+      "message": "下载已标记视频"
+   },
+   "modal_searching": {
+      "message": "下载最新视频：正在搜索视频..."
+   },
+   "modal_searching_desc": {
+      "message": "如果您认为已经有足够的视频下载，可以随时停止搜索"
+   },
+   "modal_searching_stop": {
+      "message": "停止搜索视频"
+   },
+   "name": {
+      "message": "TikTok 影片下載器 – 批次儲存"
+   },
+   "no_dates_video": {
+      "message": "找不到該日期範圍內的 TikTok 影片"
+   },
+   "now_available": {
+      "message": "可用的 TikTok 影片。"
+   },
+   "one_by_one_warning_text": {
+      "message": "使用逐一下載時，建議事先選擇或建立儲存資料夾，並關閉「每次下載時詢問儲存位置」選項"
+   },
+   "popup_reload": {
+      "message": "請重新整理頁面後再試一次"
+   },
+   "popup_to_tiktok": {
+      "message": "前往 TikTok"
+   },
+   "rate_ext": {
+      "message": "評分擴充功能"
+   },
+   "rate_ext_desc": {
+      "message": "告訴我們您的使用經驗"
+   },
+   "save": {
+      "message": "儲存"
+   },
+   "settings": {
+      "message": "設定"
+   },
+   "stop_button_description": {
+      "message": "您可以隨時點擊停止下載"
+   },
+   "to": {
+      "message": "至"
+   },
+   "tryAgainLater": {
+      "message": "請稍後再試"
+   },
+   "unmarked_all": {
+      "message": "取消所有標記"
+   },
+   "video_not_found": {
+      "message": "目前頁面找不到 TikTok 影片"
+   },
+   "video_selected": {
+      "message": "已選擇的 TikTok 影片"
+   },
+   "videos": {
+      "message": "TikTok 影片"
+   },
+   "videos_found": {
+      "message": "找到的 TikTok 影片"
+   },
+   "videos_marked": {
+      "message": "已標記的 TikTok 影片"
+   },
+   "wait_download_in_another_tab": {
+      "message": "請等待其他分頁的下載完成"
+   }
+}

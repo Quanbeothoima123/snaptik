@@ -1,0 +1,161 @@
+{
+   "available_now": {
+      "message": "Agora disponível"
+   },
+   "cancel": {
+      "message": "Cancelar"
+   },
+   "continue": {
+      "message": "Continuar"
+   },
+   "description": {
+      "message": "Descarrega vídeos do TikTok sem marca de água. Guarda múltiplos vídeos com um clique. Funciona diretamente no TikTok"
+   },
+   "disable_one_by_one_warning": {
+      "message": "Não mostrar novamente"
+   },
+   "download": {
+      "message": "Descarregar"
+   },
+   "download_all": {
+      "message": "Descarregar tudo"
+   },
+   "download_by_zip": {
+      "message": "Criar ZIP"
+   },
+   "download_from": {
+      "message": "Descarregar de"
+   },
+   "download_last": {
+      "message": "Descarregar últimos"
+   },
+   "download_marked": {
+      "message": "Descarregar marcados"
+   },
+   "download_one_by_one": {
+      "message": "Descarregar um a um"
+   },
+   "download_with_watermark_setting": {
+      "message": "Descarregar com marca de água"
+   },
+   "download_with_watermark_setting_desc": {
+      "message": "Por padrão, esta opção está DESLIGADA, o que significa que todos os vídeos serão descarregados sem marca de água, se possível"
+   },
+   "downloaded": {
+      "message": "Descarregado"
+   },
+   "downloading": {
+      "message": "A descarregar..."
+   },
+   "enough": {
+      "message": "Parar"
+   },
+   "error": {
+      "message": "Erro"
+   },
+   "found": {
+      "message": "Encontrado"
+   },
+   "go_to_downloads_settings": {
+      "message": "Ir para definições de descarregamento"
+   },
+   "later_you_can_get_more": {
+      "message": "Mais poderá descarregar depois"
+   },
+   "modal_date": {
+      "message": "Baixar por data"
+   },
+   "modal_date_available": {
+      "message": "vídeos disponíveis por enquanto. Depois pode baixar mais"
+   },
+   "modal_date_choose": {
+      "message": "Baixar por data: Escolha as datas"
+   },
+   "modal_date_note": {
+      "message": "Nota: não sabemos a data exata em que o primeiro vídeo desta página foi enviado, por isso o campo ‘Baixar de’ foi preenchido arbitrariamente"
+   },
+   "modal_last": {
+      "message": "Baixar os vídeos mais recentes"
+   },
+   "modal_last_enter": {
+      "message": "Baixar os vídeos mais recentes: Insira a quantidade"
+   },
+   "modal_marked": {
+      "message": "Baixar vídeos marcados"
+   },
+   "modal_marked_desc": {
+      "message": "Marque os vídeos do TikTok que deseja baixar"
+   },
+   "modal_marked_title": {
+      "message": "Baixar vídeos marcados"
+   },
+   "modal_searching": {
+      "message": "Baixando os vídeos mais recentes: Procurando vídeos..."
+   },
+   "modal_searching_desc": {
+      "message": "Pode parar a procura a qualquer momento se achar que já tem vídeos suficientes para baixar"
+   },
+   "modal_searching_stop": {
+      "message": "Parar procura de vídeos"
+   },
+   "name": {
+      "message": "Downloader de Vídeos TikTok – Guarda em Massa"
+   },
+   "no_dates_video": {
+      "message": "Não foram encontrados tiktoks para estas datas"
+   },
+   "now_available": {
+      "message": "tiktoks disponíveis."
+   },
+   "one_by_one_warning_text": {
+      "message": "Ao usar o descarregamento um a um, é recomendável escolher ou criar a pasta de destino antecipadamente e desligar a opção 'Perguntar sempre onde descarregar'"
+   },
+   "popup_reload": {
+      "message": "Por favor, atualize a página e tente novamente"
+   },
+   "popup_to_tiktok": {
+      "message": "Ir para o TikTok"
+   },
+   "rate_ext": {
+      "message": "Avaliar extensão"
+   },
+   "rate_ext_desc": {
+      "message": "Conte-nos a sua experiência"
+   },
+   "save": {
+      "message": "Guardar"
+   },
+   "settings": {
+      "message": "Definições"
+   },
+   "stop_button_description": {
+      "message": "Pode clicar para parar o descarregamento a qualquer momento"
+   },
+   "to": {
+      "message": "para"
+   },
+   "tryAgainLater": {
+      "message": "Tente novamente mais tarde"
+   },
+   "unmarked_all": {
+      "message": "Desmarcar tudo"
+   },
+   "video_not_found": {
+      "message": "Não foram encontrados tiktoks na página atual"
+   },
+   "video_selected": {
+      "message": "tiktoks selecionados"
+   },
+   "videos": {
+      "message": "tiktoks"
+   },
+   "videos_found": {
+      "message": "tiktoks encontrados"
+   },
+   "videos_marked": {
+      "message": "tiktoks marcados"
+   },
+   "wait_download_in_another_tab": {
+      "message": "Por favor, aguarde até terminar o descarregamento noutra aba"
+   }
+}

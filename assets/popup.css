@@ -1,0 +1,178 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 500px;
+  min-height: 180px;
+  margin: 0;
+  box-sizing: border-box;
+  transition: all 0.3s 0.3s linear;
+  background: #F5F7FB;
+  border: 2px solid #fff;
+}
+body:before {
+  content: '';
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 1;
+  background-color: #FFF;
+}
+body * {
+  box-sizing: inherit;
+}
+.header {
+  padding: 10px 10px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  background: #fff;
+  overflow: hidden;
+  text-transform: uppercase;
+}
+.header img {
+  position: relative;
+  top: 2px;
+  max-width: 202px;
+}
+.header .right_side_header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.header .right_side_header .rate [data-star] {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: bottom;
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.76097 0.632431C7.84422 0.412178 8.15578 0.412178 8.23903 0.632431L10.0113 5.32148C10.0465 5.41464 10.1326 5.47886 10.2319 5.48601L15.0039 5.8298C15.2294 5.84605 15.3242 6.12565 15.1551 6.27576L11.4619 9.55435C11.3916 9.61678 11.3612 9.7128 11.3829 9.80432L12.5527 14.745C12.6062 14.9708 12.3553 15.1452 12.1623 15.0164L8.1418 12.3346C8.05594 12.2773 7.94406 12.2773 7.8582 12.3346L3.83773 15.0164C3.6447 15.1452 3.39382 14.9708 3.44728 14.745L4.6171 9.80432C4.63877 9.7128 4.60841 9.61678 4.53808 9.55435L0.84485 6.27576C0.675752 6.12565 0.7706 5.84605 0.996129 5.8298L5.76808 5.48601C5.86741 5.47886 5.95353 5.41464 5.98874 5.32149L7.76097 0.632431Z' fill='%23E2E6FF'/%3E%3C/svg%3E%0A");
+  cursor: pointer;
+}
+.header .right_side_header .rate .stars span[data-star] {
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.76097 0.632431C7.84422 0.412178 8.15578 0.412178 8.23903 0.632431L10.0113 5.32148C10.0465 5.41464 10.1326 5.47886 10.2319 5.48601L15.0039 5.8298C15.2294 5.84605 15.3242 6.12565 15.1551 6.27576L11.4619 9.55435C11.3916 9.61678 11.3612 9.7128 11.3829 9.80432L12.5527 14.745C12.6062 14.9708 12.3553 15.1452 12.1623 15.0164L8.1418 12.3346C8.05594 12.2773 7.94406 12.2773 7.8582 12.3346L3.83773 15.0164C3.6447 15.1452 3.39382 14.9708 3.44728 14.745L4.6171 9.80432C4.63877 9.7128 4.60841 9.61678 4.53808 9.55435L0.84485 6.27576C0.675752 6.12565 0.7706 5.84605 0.996129 5.8298L5.76808 5.48601C5.86741 5.47886 5.95353 5.41464 5.98874 5.32149L7.76097 0.632431Z' fill='%23E2E6FF'/%3E%3C/svg%3E%0A");
+}
+.header .right_side_header .rate .stars:hover span[data-star] {
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.76097 0.632431C7.84422 0.412178 8.15578 0.412178 8.23903 0.632431L10.0113 5.32148C10.0465 5.41464 10.1326 5.47886 10.2319 5.48601L15.0039 5.8298C15.2294 5.84605 15.3242 6.12565 15.1551 6.27576L11.4619 9.55435C11.3916 9.61678 11.3612 9.7128 11.3829 9.80432L12.5527 14.745C12.6062 14.9708 12.3553 15.1452 12.1623 15.0164L8.1418 12.3346C8.05594 12.2773 7.94406 12.2773 7.8582 12.3346L3.83773 15.0164C3.6447 15.1452 3.39382 14.9708 3.44728 14.745L4.6171 9.80432C4.63877 9.7128 4.60841 9.61678 4.53808 9.55435L0.84485 6.27576C0.675752 6.12565 0.7706 5.84605 0.996129 5.8298L5.76808 5.48601C5.86741 5.47886 5.95353 5.41464 5.98874 5.32149L7.76097 0.632431Z' fill='%231C3EFF'/%3E%3C/svg%3E%0A");
+}
+.header .right_side_header .rate .stars:hover span[data-star]:hover ~ span[data-star] {
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.76097 0.632431C7.84422 0.412178 8.15578 0.412178 8.23903 0.632431L10.0113 5.32148C10.0465 5.41464 10.1326 5.47886 10.2319 5.48601L15.0039 5.8298C15.2294 5.84605 15.3242 6.12565 15.1551 6.27576L11.4619 9.55435C11.3916 9.61678 11.3612 9.7128 11.3829 9.80432L12.5527 14.745C12.6062 14.9708 12.3553 15.1452 12.1623 15.0164L8.1418 12.3346C8.05594 12.2773 7.94406 12.2773 7.8582 12.3346L3.83773 15.0164C3.6447 15.1452 3.39382 14.9708 3.44728 14.745L4.6171 9.80432C4.63877 9.7128 4.60841 9.61678 4.53808 9.55435L0.84485 6.27576C0.675752 6.12565 0.7706 5.84605 0.996129 5.8298L5.76808 5.48601C5.86741 5.47886 5.95353 5.41464 5.98874 5.32149L7.76097 0.632431Z' fill='%23E2E6FF'/%3E%3C/svg%3E%0A");
+}
+.header .right_side_header .rate .stars.active span[data-star] {
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.76097 0.632431C7.84422 0.412178 8.15578 0.412178 8.23903 0.632431L10.0113 5.32148C10.0465 5.41464 10.1326 5.47886 10.2319 5.48601L15.0039 5.8298C15.2294 5.84605 15.3242 6.12565 15.1551 6.27576L11.4619 9.55435C11.3916 9.61678 11.3612 9.7128 11.3829 9.80432L12.5527 14.745C12.6062 14.9708 12.3553 15.1452 12.1623 15.0164L8.1418 12.3346C8.05594 12.2773 7.94406 12.2773 7.8582 12.3346L3.83773 15.0164C3.6447 15.1452 3.39382 14.9708 3.44728 14.745L4.6171 9.80432C4.63877 9.7128 4.60841 9.61678 4.53808 9.55435L0.84485 6.27576C0.675752 6.12565 0.7706 5.84605 0.996129 5.8298L5.76808 5.48601C5.86741 5.47886 5.95353 5.41464 5.98874 5.32149L7.76097 0.632431Z' fill='%231C3EFF'/%3E%3C/svg%3E%0A");
+}
+.header .right_side_header .rate .stars.active span[data-star]:hover ~ span[data-star],
+.header .right_side_header .rate .stars.active span[data-star].select ~ span[data-star] {
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.76097 0.632431C7.84422 0.412178 8.15578 0.412178 8.23903 0.632431L10.0113 5.32148C10.0465 5.41464 10.1326 5.47886 10.2319 5.48601L15.0039 5.8298C15.2294 5.84605 15.3242 6.12565 15.1551 6.27576L11.4619 9.55435C11.3916 9.61678 11.3612 9.7128 11.3829 9.80432L12.5527 14.745C12.6062 14.9708 12.3553 15.1452 12.1623 15.0164L8.1418 12.3346C8.05594 12.2773 7.94406 12.2773 7.8582 12.3346L3.83773 15.0164C3.6447 15.1452 3.39382 14.9708 3.44728 14.745L4.6171 9.80432C4.63877 9.7128 4.60841 9.61678 4.53808 9.55435L0.84485 6.27576C0.675752 6.12565 0.7706 5.84605 0.996129 5.8298L5.76808 5.48601C5.86741 5.47886 5.95353 5.41464 5.98874 5.32149L7.76097 0.632431Z' fill='%23E2E6FF'/%3E%3C/svg%3E%0A");
+}
+.reload {
+  margin-top: 40px;
+}
+.reload .icon {
+  background-image: url(/assets/images/reload.svg);
+  background-position: 50% 30%;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  height: 48px;
+  text-align: center;
+}
+.reload .text {
+  margin-top: 25px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+}
+.settings {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+.settings .settings_header {
+  font-size: 15px;
+  font-weight: 700;
+}
+.settings_items_wrap .settings_item label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  user-select: none;
+  font-size: 16px;
+  font-weight: 400;
+}
+.settings_items_wrap .settings_item label #download_with_watermark_input {
+  display: none;
+}
+.settings_items_wrap .settings_item label #download_with_watermark_input:checked ~ .custom_checkbox {
+  background-image: url(/assets/images/checkbox_on.svg);
+}
+.settings_items_wrap .settings_item label .custom_checkbox {
+  display: inline-block;
+  margin-right: 9px;
+  height: 20px;
+  width: 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url(/assets/images/checkbox_off.svg);
+}
+.settings_items_wrap .title {
+  display: block;
+  font-size: 14px;
+}
+.settings_items_wrap .desc {
+  display: block;
+  margin-left: 31px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  margin-top: 6px;
+  color: #525252;
+}
+.settings_buttons_wrap {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.settings_buttons_wrap .settings_button {
+  color: black;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 6px 20px;
+  margin-right: 10px;
+  border: 2px #1C3EFF solid;
+  transition: all 0.3s linear;
+  min-width: 100px;
+}
+.settings_buttons_wrap .settings_button.btn_save {
+  background: #1C3EFF;
+  border-color: #1C3EFF;
+  color: #fff;
+}
+.settings_buttons_wrap .settings_button.btn_save:hover {
+  background: #236CFF;
+  border-color: #236CFF;
+}
+.settings_buttons_wrap .settings_button.btn_save:focus,
+.settings_buttons_wrap .settings_button.btn_save:active {
+  background: #1C3EFF;
+  border-color: #1C3EFF;
+  color: rgba(255, 255, 255, 0.7);
+}
+.settings_buttons_wrap .settings_button.btn_cancel {
+  background-color: transparent;
+  border-color: #000;
+  color: #000;
+}
+.settings_buttons_wrap .settings_button.btn_cancel:hover {
+  opacity: 0.8;
+}

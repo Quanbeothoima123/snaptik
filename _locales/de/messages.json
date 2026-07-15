@@ -1,0 +1,161 @@
+{
+   "available_now": {
+      "message": "Jetzt verfügbar"
+   },
+   "cancel": {
+      "message": "Abbrechen"
+   },
+   "continue": {
+      "message": "Fortfahren"
+   },
+   "description": {
+      "message": "Lade TikTok-Videos ohne Wasserzeichen herunter. Mehrere Videos mit nur einem Klick speichern. Funktioniert direkt auf TikTok"
+   },
+   "disable_one_by_one_warning": {
+      "message": "Diese Meldung nicht mehr anzeigen"
+   },
+   "download": {
+      "message": "Herunterladen"
+   },
+   "download_all": {
+      "message": "Alle herunterladen"
+   },
+   "download_by_zip": {
+      "message": "ZIP erstellen"
+   },
+   "download_from": {
+      "message": "Herunterladen von"
+   },
+   "download_last": {
+      "message": "Letzte herunterladen"
+   },
+   "download_marked": {
+      "message": "Markierte herunterladen"
+   },
+   "download_one_by_one": {
+      "message": "Einzeln herunterladen"
+   },
+   "download_with_watermark_setting": {
+      "message": "Mit Wasserzeichen herunterladen"
+   },
+   "download_with_watermark_setting_desc": {
+      "message": "Standardmäßig ist diese Option deaktiviert, d.h. alle Videos werden, wenn möglich, ohne Wasserzeichen heruntergeladen"
+   },
+   "downloaded": {
+      "message": "Heruntergeladen"
+   },
+   "downloading": {
+      "message": "Wird heruntergeladen..."
+   },
+   "enough": {
+      "message": "Stopp"
+   },
+   "error": {
+      "message": "Fehler"
+   },
+   "found": {
+      "message": "Gefunden"
+   },
+   "go_to_downloads_settings": {
+      "message": "Zu den Download-Einstellungen"
+   },
+   "later_you_can_get_more": {
+      "message": "Später kannst du mehr herunterladen"
+   },
+   "modal_date": {
+      "message": "Nach Datum herunterladen"
+   },
+   "modal_date_available": {
+      "message": "Videos derzeit verfügbar. Später können Sie mehr erhalten."
+   },
+   "modal_date_choose": {
+      "message": "Nach Datum herunterladen: Daten auswählen"
+   },
+   "modal_date_note": {
+      "message": "Hinweis: Wir kennen nicht das genaue Upload-Datum des ersten Videos auf dieser Seite, daher wurde das Feld 'Herunterladen von' willkürlich ausgefüllt."
+   },
+   "modal_last": {
+      "message": "Neueste Videos herunterladen"
+   },
+   "modal_last_enter": {
+      "message": "Neueste Videos herunterladen: Anzahl eingeben"
+   },
+   "modal_marked": {
+      "message": "Markierte Videos herunterladen"
+   },
+   "modal_marked_desc": {
+      "message": "Markieren Sie TikTok-Videos, die Sie herunterladen möchten."
+   },
+   "modal_marked_title": {
+      "message": "Markierte Videos herunterladen"
+   },
+   "modal_searching": {
+      "message": "Neueste Videos herunterladen: Suche läuft..."
+   },
+   "modal_searching_desc": {
+      "message": "Sie können die Suche jederzeit stoppen, wenn Sie genug Videos zum Herunterladen gefunden haben."
+   },
+   "modal_searching_stop": {
+      "message": "Suche nach Videos stoppen"
+   },
+   "name": {
+      "message": "TikTok Video Downloader – Mehrere speichern"
+   },
+   "no_dates_video": {
+      "message": "Für diese Daten wurden keine TikToks gefunden"
+   },
+   "now_available": {
+      "message": "TikToks verfügbar."
+   },
+   "one_by_one_warning_text": {
+      "message": "Beim Einzel-Download ist es ratsam, vorher einen Speicherordner auszuwählen oder zu erstellen und die Option 'Bei jedem Download fragen' auszuschalten"
+   },
+   "popup_reload": {
+      "message": "Bitte aktualisiere die Seite und versuche es erneut"
+   },
+   "popup_to_tiktok": {
+      "message": "Gehe zu TikTok"
+   },
+   "rate_ext": {
+      "message": "Bewerte die Erweiterung"
+   },
+   "rate_ext_desc": {
+      "message": "Sag uns, wie deine Erfahrung war"
+   },
+   "save": {
+      "message": "Speichern"
+   },
+   "settings": {
+      "message": "Einstellungen"
+   },
+   "stop_button_description": {
+      "message": "Du kannst jederzeit auf Stopp klicken, um den Download abzubrechen"
+   },
+   "to": {
+      "message": "bis"
+   },
+   "tryAgainLater": {
+      "message": "Später erneut versuchen"
+   },
+   "unmarked_all": {
+      "message": "Alle Markierungen entfernen"
+   },
+   "video_not_found": {
+      "message": "Keine TikToks auf der aktuellen Seite gefunden"
+   },
+   "video_selected": {
+      "message": "TikToks ausgewählt"
+   },
+   "videos": {
+      "message": "TikToks"
+   },
+   "videos_found": {
+      "message": "TikToks gefunden"
+   },
+   "videos_marked": {
+      "message": "TikToks markiert"
+   },
+   "wait_download_in_another_tab": {
+      "message": "Bitte warte, bis der Download in einem anderen Tab abgeschlossen ist"
+   }
+}
